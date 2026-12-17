@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: vulkan-validation-layers
-  version: "1.4.363.1"
+  version: "1.4.370.0"
 
 package:
   name: vulkan-validation-layers
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/KhronosGroup/Vulkan-ValidationLayers/archive/refs/tags/vulkan-sdk-${{ version }}.tar.gz
-  sha256: e79809a172639518c4a3a0703ec16dfc41f95a3c15e3f390745c51c326819790
+  sha256: 76ee203b7db24865076ad173d1a20246efa8b3373f9a8c33e3cdc7e601bcb072
 
 build:
   number: 0
